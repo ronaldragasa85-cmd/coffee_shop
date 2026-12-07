@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bean & Brew | Login</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <video autoplay muted loop playsinline id="bg-video">
+        <source src="videos/coffee.mp4" type="video/mp4">
+    </video>
+
+    <div class="login-container">
+
+        <div class="login-card">
+
+            <div class="logo">☕</div>
+
+            <h1>Bean & Brew</h1>
+            <p class="subtitle">Welcome back, coffee lover!</p>
+
+            <form action="login.php" method="POST">
+
+                <div class="input-group">
+                    <label for="email">Email Address</label>
+                    <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required
+                    >
+                </div>
+
+                <div class="input-group">
+                    <label for="password">Password</label>
+
+                    <div class="password-wrapper">
+                        <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Enter your password"
+                        required
+                        >
+
+                        <button
+                            type="button"
+                            id="togglePassword"
+                        >
+                            Show
+                        </button>
+                    </div>
+                </div>
+
+                <div class="options">
+                    <label>
+                        <input type="checkbox" id="remember">
+                        Remember me
+                    </label>
+
+                    <a href="">Forgot password?</a>
+                </div>
+
+                <button type="submit" class="login-btn">
+                    Login
+                </button>
+
+                <p id="message"></p>
+
+            </form>
+
+            <div class="register">
+                Don't have an account?
+                <a href="register.html">Sign up</a>
+            </div>
+
+            <p class="footer">
+                Fresh coffee, fresh beginnings. ☕
+            </p>
+
+        </div>
+
+    </div>
+
+    <script src="login.js"></script>
+</body>
+</html>

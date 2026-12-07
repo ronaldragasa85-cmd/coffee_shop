@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bean & Brew | Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+    <div class="sidebar">
+
+        <h2>☕ Bean & Brew</h2>
+
+        <nav>
+            <a href="menu.php" class="active">🏠 Dashboard</a>
+            <a href="#menu.php">☕ Coffee Menu</a>
+            <a href="my_orders.php">My Orders</a>
+            <a href="#profile">👤 My Profile</a>
+        </nav>
+
+        <button id="logoutBtn" class="logout-btn">
+            Logout
+        </button>
+
+    </div>
+
+    <main class="main-content">
+
+        <header>
+            <div>
+                <h1>Dashboard</h1>
+                <p id="welcomeMessage">Welcome to Bean & Brew!</p>
+            </div>
+
+            <div class="profile-icon">👤</div>
+        </header>
+
+        <section class="welcome-banner">
+            <div>
+                <h2>Good coffee, good mood! ☕</h2>
+                <p>Your favorite coffee is waiting for you.</p>
+            </div>
+        </section>
+
+        <section class="stats">
+
+            <div class="stat-card">
+                <h3>Total Orders</h3>
+                <p>12</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Favorite Drink</h3>
+                <p>Latte</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Rewards Points</h3>
+                <p>250</p>
+            </div>
+
+        </section>
+
+        <section id="menu" class="menu-section">
+
+            <h2>Our Popular Coffee</h2>
+
+            <div class="coffee-grid">
+
+                <div class="coffee-card">
+                    <div class="coffee-image">☕</div>
+                    <h3>Espresso</h3>
+                    <p>Strong and rich coffee.</p>
+                    <span>₱100</span>
+                </div>
+
+                <div class="coffee-card">
+                    <div class="coffee-image">🥛</div>
+                    <h3>Cappuccino</h3>
+                    <p>Espresso with creamy milk foam.</p>
+                    <span>₱130</span>
+                </div>
+
+                <div class="coffee-card">
+                    <div class="coffee-image">🧋</div>
+                    <h3>Iced Latte</h3>
+                    <p>Refreshing coffee with milk.</p>
+                    <span>₱150</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="orders" class="orders-section">
+
+            <h2>Recent Orders</h2>
+
+            <div class="order-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Order ID</th>
+                            <th>Product</th>
+                            <th>Price</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>#001</td>
+                            <td>Cappuccino</td>
+                            <td>₱130</td>
+                            <td class="completed">Completed</td>
+                        </tr>
+
+                        <tr>
+                            <td>#002</td>
+                            <td>Iced Latte</td>
+                            <td>₱150</td>
+                            <td class="pending">Pending</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+        <footer>
+            © 2026 Bean & Brew Coffee Shop. All rights reserved.
+        </footer>
+
+    </main>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
